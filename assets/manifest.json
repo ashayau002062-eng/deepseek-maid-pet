@@ -1,0 +1,471 @@
+{
+  "animations": {
+    "idle": {
+      "source": "深海女仆眨眼呼吸动画精灵表.png",
+      "frames": [
+        {
+          "file": "idle_00.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "idle_01.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "idle_02.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "idle_03.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "idle_04.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "idle_05.png",
+          "bounds": [
+            103,
+            17,
+            422,
+            512
+          ]
+        }
+      ]
+    },
+    "walk": {
+      "source": "鲸尾女仆八帧行走动画精灵表.png",
+      "frames": [
+        {
+          "file": "walk_00.png",
+          "bounds": [
+            32,
+            31,
+            454,
+            512
+          ]
+        },
+        {
+          "file": "walk_01.png",
+          "bounds": [
+            35,
+            30,
+            464,
+            512
+          ]
+        },
+        {
+          "file": "walk_02.png",
+          "bounds": [
+            34,
+            40,
+            467,
+            512
+          ]
+        },
+        {
+          "file": "walk_03.png",
+          "bounds": [
+            27,
+            38,
+            485,
+            512
+          ]
+        },
+        {
+          "file": "walk_04.png",
+          "bounds": [
+            28,
+            34,
+            458,
+            512
+          ]
+        },
+        {
+          "file": "walk_05.png",
+          "bounds": [
+            25,
+            33,
+            451,
+            512
+          ]
+        },
+        {
+          "file": "walk_06.png",
+          "bounds": [
+            26,
+            33,
+            452,
+            512
+          ]
+        },
+        {
+          "file": "walk_07.png",
+          "bounds": [
+            33,
+            24,
+            444,
+            512
+          ]
+        }
+      ]
+    },
+    "angry": {
+      "source": "鲸尾女仆的情绪六连帧.png",
+      "frames": [
+        {
+          "file": "angry_00.png",
+          "bounds": [
+            109,
+            20,
+            456,
+            512
+          ]
+        },
+        {
+          "file": "angry_01.png",
+          "bounds": [
+            108,
+            20,
+            456,
+            512
+          ]
+        },
+        {
+          "file": "angry_02.png",
+          "bounds": [
+            111,
+            20,
+            457,
+            512
+          ]
+        },
+        {
+          "file": "angry_03.png",
+          "bounds": [
+            110,
+            20,
+            459,
+            512
+          ]
+        },
+        {
+          "file": "angry_04.png",
+          "bounds": [
+            109,
+            18,
+            459,
+            512
+          ]
+        },
+        {
+          "file": "angry_05.png",
+          "bounds": [
+            112,
+            17,
+            459,
+            512
+          ]
+        }
+      ]
+    },
+    "smile": {
+      "source": "鲸尾女仆的六格表情动画.png",
+      "frames": [
+        {
+          "file": "smile_00.png",
+          "bounds": [
+            103,
+            9,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "smile_01.png",
+          "bounds": [
+            103,
+            8,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "smile_02.png",
+          "bounds": [
+            103,
+            8,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "smile_03.png",
+          "bounds": [
+            103,
+            9,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "smile_04.png",
+          "bounds": [
+            103,
+            11,
+            422,
+            512
+          ]
+        },
+        {
+          "file": "smile_05.png",
+          "bounds": [
+            103,
+            13,
+            422,
+            512
+          ]
+        }
+      ]
+    },
+    "sleep": {
+      "source": "打瞌睡女仆的惊醒循环.png",
+      "frames": [
+        {
+          "file": "sleep_00.png",
+          "bounds": [
+            111,
+            92,
+            468,
+            512
+          ]
+        },
+        {
+          "file": "sleep_01.png",
+          "bounds": [
+            112,
+            95,
+            467,
+            512
+          ]
+        },
+        {
+          "file": "sleep_02.png",
+          "bounds": [
+            113,
+            110,
+            469,
+            512
+          ]
+        },
+        {
+          "file": "sleep_03.png",
+          "bounds": [
+            111,
+            90,
+            465,
+            512
+          ]
+        },
+        {
+          "file": "sleep_04.png",
+          "bounds": [
+            113,
+            92,
+            471,
+            512
+          ]
+        },
+        {
+          "file": "sleep_05.png",
+          "bounds": [
+            116,
+            97,
+            469,
+            512
+          ]
+        }
+      ]
+    },
+    "dragged": {
+      "source": "抓住帽顶的女仆鲸娘动画分镜.png",
+      "frames": [
+        {
+          "file": "dragged_00.png",
+          "bounds": [
+            111,
+            23,
+            439,
+            512
+          ]
+        },
+        {
+          "file": "dragged_01.png",
+          "bounds": [
+            108,
+            23,
+            475,
+            512
+          ]
+        },
+        {
+          "file": "dragged_02.png",
+          "bounds": [
+            106,
+            16,
+            489,
+            491
+          ]
+        },
+        {
+          "file": "dragged_03.png",
+          "bounds": [
+            100,
+            16,
+            475,
+            477
+          ]
+        },
+        {
+          "file": "dragged_04.png",
+          "bounds": [
+            113,
+            16,
+            474,
+            502
+          ]
+        },
+        {
+          "file": "dragged_05.png",
+          "bounds": [
+            85,
+            16,
+            489,
+            480
+          ]
+        }
+      ]
+    },
+    "fall": {
+      "source": "胖鲨女仆跌倒起身动画组.png",
+      "frames": [
+        {
+          "file": "fall_00.png",
+          "bounds": [
+            48,
+            119,
+            464,
+            512
+          ]
+        },
+        {
+          "file": "fall_01.png",
+          "bounds": [
+            35,
+            108,
+            463,
+            512
+          ]
+        },
+        {
+          "file": "fall_02.png",
+          "bounds": [
+            2,
+            128,
+            480,
+            512
+          ]
+        },
+        {
+          "file": "fall_03.png",
+          "bounds": [
+            5,
+            187,
+            495,
+            512
+          ]
+        },
+        {
+          "file": "fall_04.png",
+          "bounds": [
+            23,
+            186,
+            496,
+            512
+          ]
+        },
+        {
+          "file": "fall_05.png",
+          "bounds": [
+            87,
+            128,
+            483,
+            512
+          ]
+        },
+        {
+          "file": "fall_06.png",
+          "bounds": [
+            81,
+            80,
+            459,
+            512
+          ]
+        },
+        {
+          "file": "fall_07.png",
+          "bounds": [
+            80,
+            22,
+            452,
+            512
+          ]
+        }
+      ]
+    },
+    "fin": {
+      "source": "深海女仆眨眼呼吸动画精灵表.png",
+      "frames": [
+        {
+          "file": "fin_00.png",
+          "bounds": [
+            338,
+            343,
+            419,
+            499
+          ]
+        }
+      ]
+    }
+  },
+  "summary": {
+    "size": 512,
+    "totalFrames": 47
+  }
+}

@@ -1,0 +1,38 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+
+# 构建产物与自检输出（二进制通过 GitHub Release 分发）
+build/
+dist/
+selftest_output/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 备份与临时文件
+*.zip
+*.bak
+*.tmp
+*.log
+
+# 凭据
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# 本地工具状态
+.pi/

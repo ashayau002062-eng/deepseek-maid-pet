@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "comment": "动画配置: 新增素材只需在 assets/frames 放 {prefix}_NN.png 并在此登记. sheet/rows/cols 记录原始精灵表切割来源(供 tools/prepare_sprites.py 自动切割), frame_indices 为实际播放帧子集, loop: loop|once|pingpong|hold, next: once 播完后的状态",
+  "settings": {
+    "pet_height_px": 230,
+    "min_height_px": 110,
+    "max_height_px": 420,
+    "speed_default": 1.0,
+    "speed_options": [0.5, 0.75, 1.0, 1.5, 2.0],
+    "sleep_after_sec": 60,
+    "blink_interval_sec": [3.5, 7.0],
+    "smile_interval_sec": [20, 45],
+    "walk_burst_sec": [3.5, 6.5],
+    "walk_rest_sec": [6, 14],
+    "walk_speed_px_s": [68, 82],
+    "click_window_ms": 1200,
+    "clicks_for_angry": 3,
+    "gravity_px_s2": 1500,
+    "bounce_damping": 0.42,
+    "bounce_min_vy": 140,
+    "autostart_default": false
+  },
+  "animations": {
+    "idle": {
+      "sheet": "深海女仆眨眼呼吸动画精灵表.png", "rows": 2, "cols": 3,
+      "prefix": "idle", "frame_count": 6, "frame_indices": [0],
+      "fps": 1, "loop": "loop", "next": null,
+      "trigger": "default_ground_state"
+    },
+    "blink": {
+      "sheet": "深海女仆眨眼呼吸动画精灵表.png", "rows": 2, "cols": 3,
+      "prefix": "idle", "frame_count": 6, "frame_indices": [1, 2, 2, 3, 4, 5],
+      "fps": 18, "loop": "once", "next": "return",
+      "trigger": "single_click_or_periodic"
+    },
+    "walk": {
+      "sheet": "鲸尾女仆八帧行走动画精灵表.png", "rows": 2, "cols": 4,
+      "prefix": "walk", "frame_count": 8, "frame_indices": [0, 1, 2, 3, 4, 5, 6, 7],
+      "fps": 8, "loop": "loop", "next": null,
+      "trigger": "autonomous_on_taskbar"
+    },
+    "angry": {
+      "sheet": "鲸尾女仆的情绪六连帧.png", "rows": 2, "cols": 3,
+      "prefix": "angry", "frame_count": 6, "frame_indices": [0, 1, 2, 2, 2, 2, 3, 3, 4, 5, 5],
+      "fps": 7, "loop": "once", "next": "return",
+      "trigger": "rapid_clicks_x3"
+    },
+    "smile": {
+      "sheet": "鲸尾女仆的六格表情动画.png", "rows": 2, "cols": 3,
+      "prefix": "smile", "frame_count": 6, "frame_indices": [2, 1, 0, 0, 1, 2, 3, 4, 5, 5, 5, 4],
+      "fps": 7, "loop": "once", "next": "return",
+      "trigger": "random_creepy_smile"
+    },
+    "sleep": {
+      "sheet": "打瞌睡女仆的惊醒循环.png", "rows": 2, "cols": 3,
+      "prefix": "sleep", "frame_count": 6, "frame_indices": [0, 1, 2, 2, 2, 2, 2, 2, 1],
+      "fps": 1.8, "loop": "loop", "next": null,
+      "trigger": "idle_timeout_60s"
+    },
+    "wake": {
+      "sheet": "打瞌睡女仆的惊醒循环.png", "rows": 2, "cols": 3,
+      "prefix": "sleep", "frame_count": 6, "frame_indices": [3, 3, 3, 4, 4, 5, 1, 0],
+      "fps": 7, "loop": "once", "next": "idle",
+      "trigger": "interaction_from_sleep"
+    },
+    "dragged": {
+      "sheet": "抓住帽顶的女仆鲸娘动画分镜.png", "rows": 2, "cols": 3,
+      "prefix": "dragged", "frame_count": 6, "frame_indices": [1, 2, 3, 4, 5, 5, 4, 3, 2],
+      "fps": 7, "loop": "loop", "next": null,
+      "trigger": "being_dragged"
+    },
+    "fall": {
+      "sheet": "胖鲨女仆跌倒起身动画组.png", "rows": 2, "cols": 4,
+      "prefix": "fall", "frame_count": 8, "frame_indices": [0, 1],
+      "fps": 7, "loop": "hold", "next": null,
+      "trigger": "falling_after_throw"
+    },
+    "land": {
+      "sheet": "胖鲨女仆跌倒起身动画组.png", "rows": 2, "cols": 4,
+      "prefix": "fall", "frame_count": 8, "frame_indices": [2, 3, 3, 3, 4, 4, 5, 6, 7],
+      "fps": 8, "loop": "once", "next": "idle",
+      "trigger": "landed_after_fall"
+    }
+  }
+}
